@@ -1,0 +1,65 @@
+.hero-cover {
+  position: relative;
+  min-height: 760px;
+  border-radius: 0;
+  background:
+    linear-gradient(to right, rgba(0, 32, 70, 0.92), rgba(0, 32, 70, 0.55)),
+    url('/src/assets/images/hero-ev.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  padding: 72px 48px;
+  margin-bottom: 96px;
+  overflow: hidden;
+}
+
+.hero-cover__overlay {
+  max-width: 760px;
+}
+
+.hero-cover__eyebrow {
+  margin: 0 0 24px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.hero-cover__title {
+  margin: 0 0 24px;
+  font-size: clamp(64px, 10vw, 130px);
+  line-height: 0.88;
+  letter-spacing: -0.06em;
+  color: white;
+}
+
+.hero-cover__desc {
+  max-width: 620px;
+  margin: 0;
+  font-size: 26px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.overview-intro {
+  display: grid;
+  grid-template-columns: 4fr 7fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.overview-intro__left h2 {
+  margin: 0;
+  font-size: clamp(36px, 5vw, 60px);
+  line-height: 0.98;
+  letter-spacing: -0.04em;
+  color: var(--primary);
+}
+
+.overview-intro__right p {
+  font-size: 22px;
+  line-height: 1.65;
+  color: var(--text-muted);
+}
